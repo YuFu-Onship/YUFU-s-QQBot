@@ -1,0 +1,38 @@
+{
+    "pixiv": {
+        "first_visit_datetime_pc": "",
+        "cc1": "",
+        "__cf_bm": "",
+        "p_ab_id": "",
+        "p_ab_id_2": "",
+        "p_ab_d_id": "",
+        "cf_clearance": "",
+        "yuid_b": "",
+        "_gid": "",
+        "PHPSESSID": "",
+        "device_token": "",
+        "privacy_policy_agreement": "",
+        "c_type": "",
+        "privacy_policy_notification": "",
+        "a_type": "",
+        "b_type": ""
+    },
+    "pixiv_DrissionPage": {
+        "p_ab_id": "",
+        "p_ab_id_2": "",
+        "p_ab_d_id": "",
+        "yuid_b": "",
+        "PHPSESSID": "",
+        "privacy_policy_agreement": "",
+        "c_type": "",
+        "privacy_policy_notification": "",
+        "a_type": "",
+        "b_type": "",
+        "street_tutorial_desktop": "",
+        "login_ever": "",
+        "__cf_bm": "",
+        "cf_clearance": "",
+        "path": "",
+        "domain": ".m.pixiv.net"
+    }
+}
